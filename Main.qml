@@ -1,5 +1,6 @@
 import QtQuick
 import QtCore
+import Quickshell.Io
 import qs.Commons
 
 Item {

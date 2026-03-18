@@ -1,0 +1,19 @@
+{
+  "id": "noctalia-dynamic-ui",
+  "name": "Noctalia Dynamic UI",
+  "version": "0.1.0",
+  "author": "Codex",
+  "description": "Render ad-hoc panel interfaces from JSON payloads with a reusable QML component library",
+  "minNoctaliaVersion": "3.9.0",
+  "entryPoints": {
+    "panel": "Panel.qml",
+    "main": "Main.qml"
+  },
+  "defaultSettings": {
+    "panelTitle": "Dynamic UI",
+    "interfaceSpecJson": "",
+    "lastUpdated": "",
+    "lastActionId": "",
+    "lastActionPayloadJson": ""
+  }
+}
